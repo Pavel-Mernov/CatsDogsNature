@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Фон с одной из нескольких статических картинок -->
+    <ImageView
+        android:id="@+id/backgroundImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/forest_1" />
+
+    <!-- Кнопка "Нравится" снизу с отступом, округлая, синяя с белым текстом -->
+    <Button
+        android:id="@+id/button_like"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:text="Нравится"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#2196F3"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_above="@+id/navigation_bar"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/rounded_button_green" />
+
+    <!-- Навигационная панель снизу с тремя кнопками -->
+    <LinearLayout
+        android:id="@+id/navigation_bar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:background="#FFFFFF"
+        android:elevation="4dp">
+
+        <Button
+            android:id="@+id/nav_cats"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Кошки"
+            android:background="?attr/selectableItemBackground"
+            android:textColor="#000000" />
+
+        <Button
+            android:id="@+id/nav_dogs"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Собачки"
+            android:background="?attr/selectableItemBackground"
+            android:textColor="#000000" />
+
+        <Button
+            android:id="@+id/nav_nature"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="Природа"
+            android:background="?attr/selectableItemBackground"
+            android:textColor="#000000" />
+    </LinearLayout>
+
+</RelativeLayout>
