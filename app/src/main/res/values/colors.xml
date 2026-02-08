@@ -2,4 +2,8 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <!-- Навигация: слегка фиолетовые -->
+    <color name="nav_indicator">#FFE8E0F5</color>
+    <color name="nav_text_selected">#FF5E35B1</color>
+    <color name="nav_text_unselected">#FFB0A0C8</color>
 </resources>

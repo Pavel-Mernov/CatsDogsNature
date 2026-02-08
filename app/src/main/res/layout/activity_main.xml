@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical">
@@ -10,39 +11,56 @@
         android:layout_height="0dp"
         android:layout_weight="1" />
 
-    <LinearLayout
+    <FrameLayout
         android:id="@+id/navigation_bar"
         android:layout_width="match_parent"
         android:layout_height="60dp"
         android:background="#FFFFFF"
-        android:elevation="4dp"
-        android:orientation="horizontal">
+        android:clipChildren="true"
+        android:elevation="4dp">
 
-        <Button
-            android:id="@+id/nav_cats"
+        <View
+            android:id="@+id/nav_indicator"
             android:layout_width="0dp"
             android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:background="?attr/selectableItemBackground"
-            android:text="Кошки"
-            android:textColor="#000000" />
+            android:layout_gravity="start"
+            android:background="@drawable/nav_indicator_bg"
+            android:visibility="invisible" />
 
-        <Button
-            android:id="@+id/nav_dogs"
-            android:layout_width="0dp"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:background="?attr/selectableItemBackground"
-            android:text="Собачки"
-            android:textColor="#000000" />
+            android:orientation="horizontal">
 
-        <Button
-            android:id="@+id/nav_fish"
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:background="?attr/selectableItemBackground"
-            android:text="Рыбка"
-            android:textColor="#000000" />
-    </LinearLayout>
+            <Button
+                android:id="@+id/nav_cats"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:text="Кошки"
+                android:textColor="@color/nav_text_unselected"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/nav_dogs"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:text="Собачки"
+                android:textColor="@color/nav_text_unselected"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/nav_fish"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:text="Рыбка"
+                android:textColor="@color/nav_text_unselected"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </FrameLayout>
 </LinearLayout>
