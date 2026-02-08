@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Body -->
+    <group
+        android:name="body"
+        android:pivotX="60"
+        android:pivotY="70">
+        <path
+            android:fillColor="#8D6E63"
+            android:pathData="M55,45 L55,85 Q60,92 65,85 L65,45 Q60,38 55,45 Z" />
+        <!-- Chest -->
+        <path
+            android:fillColor="#A1887F"
+            android:pathData="M48,65 L72,65 L70,88 L50,88 Z" />
+        <!-- Head -->
+        <path
+            android:fillColor="#8D6E63"
+            android:pathData="M60,28 m-28,0 a28,28 0 1,1 56,0 a28,28 0 1,1 -56,0" />
+        <!-- Left ear -->
+        <path
+            android:name="earLeft"
+            android:fillColor="#6D4C41"
+            android:pathData="M38,8 L25,0 L35,25 Z" />
+        <!-- Right ear -->
+        <path
+            android:name="earRight"
+            android:fillColor="#6D4C41"
+            android:pathData="M82,8 L95,0 L85,25 Z" />
+        <!-- Snout -->
+        <path
+            android:fillColor="#A1887F"
+            android:pathData="M60,35 L45,52 L60,58 L75,52 Z" />
+        <!-- Nose -->
+        <path
+            android:fillColor="#212121"
+            android:pathData="M60,48 m-5,0 a5,5 0 1,1 10,0 a5,5 0 1,1 -10,0" />
+        <!-- Left eye -->
+        <path
+            android:fillColor="#212121"
+            android:pathData="M48,22 m-3,0 a3,3 0 1,1 6,0 a3,3 0 1,1 -6,0" />
+        <!-- Right eye -->
+        <path
+            android:fillColor="#212121"
+            android:pathData="M72,22 m-3,0 a3,3 0 1,1 6,0 a3,3 0 1,1 -6,0" />
+    </group>
+
+    <!-- Tail - animatable -->
+    <group
+        android:name="tail"
+        android:pivotX="65"
+        android:pivotY="82">
+        <path
+            android:fillColor="#6D4C41"
+            android:pathData="M65,82 L68,60 Q70,40 85,25 Q88,30 82,38 Q72,55 65,78 Z" />
+    </group>
+</vector>

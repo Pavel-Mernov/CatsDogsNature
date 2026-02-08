@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/vector_fish">
+    <target
+        android:name="tail"
+        android:animation="@animator/fish_tail_sway" />
+    <target
+        android:name="body"
+        android:animation="@animator/fish_body_sway" />
+</animated-vector>
