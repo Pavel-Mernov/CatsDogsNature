@@ -1,15 +1,25 @@
 package com.example.catsdogsnature
 
+import android.graphics.drawable.Animatable
 import android.os.Bundle
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
+import com.example.catsdogsnature.databinding.ActivityCatsBinding
 
 class CatsActivity : AppCompatActivity() {
+
+    private lateinit var binding: ActivityCatsBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_cats)
+        binding = ActivityCatsBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        startCatAnimation()
+    }
 
+    private fun startCatAnimation() {
+        val drawable = binding.catAnimated.drawable
+        if (drawable is Animatable) {
+            drawable.start()
+        }
     }
 }
